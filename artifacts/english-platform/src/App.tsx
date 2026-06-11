@@ -11,6 +11,7 @@ import CourseDetail from "@/pages/course-detail";
 import Lesson from "@/pages/lesson";
 import Dashboard from "@/pages/dashboard";
 import Pricing from "@/pages/pricing";
+import Placement from "@/pages/placement";
 import CheckoutSuccess from "@/pages/checkout-success";
 
 const queryClient = new QueryClient();
@@ -25,6 +26,7 @@ function Router() {
         <Route path="/lessons/:id" component={Lesson} />
         <Route path="/dashboard" component={Dashboard} />
         <Route path="/pricing" component={Pricing} />
+        <Route path="/placement" component={Placement} />
         <Route path="/checkout/success" component={CheckoutSuccess} />
         <Route component={NotFound} />
       </Switch>

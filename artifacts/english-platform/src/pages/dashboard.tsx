@@ -237,11 +237,13 @@ export default function Dashboard() {
                 <GraduationCap className="w-32 h-32 transform rotate-12" />
               </div>
               <CardContent className="p-6 relative z-10">
-                <h3 className="font-bold text-lg mb-2">Need a challenge?</h3>
-                <p className="text-slate-400 text-sm mb-6">Take our placement test to find courses matching your exact skill level.</p>
-                <Button variant="secondary" className="w-full font-bold">
-                  Take Placement Test
-                </Button>
+                <h3 className="font-bold text-lg mb-2">¿Cuál es tu nivel?</h3>
+                <p className="text-slate-400 text-sm mb-6">Haz el test de nivelación gratuito y te asignamos el libro Pearson correcto.</p>
+                <Link href="/placement">
+                  <Button variant="secondary" className="w-full font-bold">
+                    Hacer test de nivelación
+                  </Button>
+                </Link>
               </CardContent>
             </Card>
           </div>
