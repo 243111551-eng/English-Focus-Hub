@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "rXvl0II4AkFIVoK2Z9UCG"
+uri = "file://artifacts/english-platform/src/assets/hero.png"
+type = "image"
+title = "Hero learning environment"
+
+[[generated]]
+id = "aBUga-b_JhHe1H9sC6mCB"
+uri = "file://artifacts/english-platform/src/assets/course-1.png"
+type = "image"
+title = "Beginner English course thumbnail"
+
+[[generated]]
+id = "gZx5JuK0-AMy3LNKxd1XL"
+uri = "file://artifacts/english-platform/src/assets/course-2.png"
+type = "image"
+title = "Intermediate English course thumbnail"
+
+[[generated]]
+id = "Hry9Uo2RSr5dPRe8FIhCR"
+uri = "file://artifacts/english-platform/src/assets/course-3.png"
+type = "image"
+title = "Advanced Business English thumbnail"
